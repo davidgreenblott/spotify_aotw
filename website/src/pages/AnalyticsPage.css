@@ -26,3 +26,23 @@
   border-radius: var(--radius);
   padding: 1.5rem 1rem 1rem;
 }
+
+.chart-note {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin: 0.75rem 0.5rem 0;
+}
+
+.genre-tooltip {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 0.6rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+.genre-tooltip ul {
+  list-style: none;
+  margin-top: 0.35rem;
+  color: var(--text-secondary);
+}
